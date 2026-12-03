@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Rivière Sauvage for rafting reservations, questions, and suggestions.">
+    <meta name="author" content="Jorge Alberto Ayala Sánchez">
+    <title>Contact Us | Rivière Sauvage</title>
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo_raft.jpg" alt="rafting site logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="contact-info">
+            <h1>Rivière Sauvage</h1>
+            <p>Address : Snake River, Hells Canyon, Riggins, Idaho 83549 United States</p>
+            <p>Phone:+1 (307) 555-0148</p>
+            <p>Email: info@rivieresauvage.com</p>
+        </section>
+        <div class="contact-layout">
+            <iframe class="contact-map" src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d22513.811379424493!2d-116.73782176226348!3d45.142009551031805!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2ssv!4v1796246190578!5m2!1ses!2ssv" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Rivière Sauvage location">
+            </iframe>
+
+            <section class="contact-form">
+                <h2>Contact Us</h2>
+                <form action="">
+
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <p>Purpose of Message</p>
+
+                    <div class="radio-option">
+                        <input type="radio" id="general" name="purpose" value="general " required>
+                        <label for="general">General Inquiry</label>
+                    </div>
+
+                    <div class="radio-option">
+                        <input type="radio" id="reservation" name="purpose" value="reservation">
+                        <label for="reservation">Reservation Questions</label>
+                    </div>
+
+                    <div class="radio-option">
+                        <input type="radio" id="suggestion" name="purpose" value="suggestion">
+                        <label for="suggestion">Website Suggestion</label>
+                    </div>
+
+                    <label for="message">Message:</label>
+                    <textarea name="message" id="message" rows="5" required></textarea>
+
+                    <div class="radio-option">
+                        <input type="checkbox" id="subscribe" name="subscribe">
+                        <label for="subscribe">Please subscribe me to the monthly newsletter</label>
+                    </div>
+
+                    <button type="submit">Get in Touch!</button>
+
+                </form>
+            </section>
+        </div>
+
+        <section class="team-profile">
+            <h2>Meet our RS Team</h2>
+
+            <div class="employee-profiles">
+
+                <div class="employee">
+                    <img src="images/jorge_ayala_foto1.jpeg" alt="Jorge Ayala, General Manager">
+                    <p>Jorge Ayala - General Manager</p>
+                </div>
+                <div class="employee">
+                    <img src="images/S_jhonson.jpeg" alt="Sarah Johnson, Customer Service">
+                    <p>Sarah Johnson - Customer Service</p>
+                </div>
+                <div class="employee">
+                    <img src="images/m_brown.jpeg" alt="Michael Brown, Rafting Guide">
+                    <p>Michael Brown - Rafting Guide</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <p>©2026 🌊 Rivière Sauvage 🚣 Jorge Sanchez El Salvador</p>
+        <nav class="socialmedia">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+                <img src="images/facebook_1384053.png" alt="facebook" width="40" height="40">
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                <img src="images/instagram_3955027.png" alt="instagram" width="40" height="40">
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                <img src="images/linkedin_3992606.png" alt="linkedin" width="40" height="40">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
