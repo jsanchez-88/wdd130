@@ -157,12 +157,13 @@ section p {
 }
 
 nav,
-section,
 article {
     margin: 16px;
     padding: 8px;
 }
-
+section {
+    margin: 20px;
+}
 /* Adventures Section */
 
 .adventures {
